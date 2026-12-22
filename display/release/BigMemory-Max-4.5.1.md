@@ -136,6 +136,19 @@ BigMemory Max 4.5.1 introduced the following new capabilities:
   * json-smart to 2.4.11
   * shiro to 3.0.1
 
+### 4.5.1.11
+* Release Date: 2026/12/22
+* Resolved
+  * Internal maintenance items
+* Security Updates to Third Party Libraries
+  * [TAB-10312] Search index overflow leads to server crash
+  * Update docker base image version 
+  * jackson to 2.21.9
+  * accessors-smart to 2.6.1
+  * json-smart to 2.6.1
+  * Shiro to 3.0.2
+  * encoder to 1.6.0
+
 <!-- Next entrypoint --> 
 
 <br>
