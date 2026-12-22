@@ -293,6 +293,18 @@ BigMemory Max 4.4.1 introduced the following new capabilities:
   * guava to 33.7.2-jre
   * slf4j to 2.0.20
 
+### 4.4.1.25
+* Release Date: 2026/12/22
+* Resolved
+  * Internal maintenance items.
+* Security Updates to Third Party Libraries
+  * Update docker base image version 
+  * jackson to 2.21.9
+  * commons-codec to 1.23.0
+  * accessors-smart to 2.6.1
+  * json-smart to 2.6.1
+  * shiro to 3.0.2
+
 <!-- Next entrypoint --> 
 
 <br>
