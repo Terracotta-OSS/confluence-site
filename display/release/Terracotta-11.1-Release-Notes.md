@@ -328,6 +328,29 @@ The Terracotta 11.1 release builds upon the enterprise readiness features and an
   * jackson to 2.18.11
   * Calcite to 1.29.0
 
+### 11.1.0.26
+* Release Date: 2026/12/22
+* Resolved
+  * Internal maintenance items
+* Security Updates to Third Party Libraries
+  * Update docker base image version
+  * micrometer to 1.18.0
+  * logback to 1.6.8
+  * jackson to 2.18.13
+  * jackson to 2.22.4  
+  * classmate to 1.8.0
+  * zstd-jni to 1.5.7-24
+  * commons-codec to 1.23.0
+  * commons-logging to 1.4.0
+  * Prometheus to 1.10.0
+  * commons-lang3 to 3.22.0
+  * Parquet to 1.18.2
+  * hibernate-validator to 9.1.6.Final
+  * snakeyaml to 2.7
+  * Spring Boot to 4.2.0
+  * Spring Security to 7.2.0
+  * Spring to 7.1.0
+
 
 <!-- Next entrypoint --> 
 
